@@ -9,11 +9,11 @@
     "screenshots": "node scripts/generate-screenshots.mjs"
   },
   "devDependencies": {
-    "@cloudflare/vitest-pool-workers": "^0.22.0",
-    "@cloudflare/workers-types": "^5.20260831.1",
-    "typescript": "^7.0.2",
-    "vitest": "~4.1.11",
+    "@cloudflare/vitest-pool-workers": "^0.23.0",
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "typescript": "^7.1.2",
+    "vitest": "~5.1.2",
     "esbuild": "^0.28.2",
-    "wrangler": "^4.127.1"
+    "wrangler": "^4.176.0"
   }
 }
